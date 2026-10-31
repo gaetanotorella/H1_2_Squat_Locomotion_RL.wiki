@@ -2,7 +2,7 @@ Requires the Isaac Lab environment of [Installation § 6](Installation#6-isaac-l
 The commands run from `training/`; runs are written to `training/logs/rsl_rl/unitree_h1_2_squat/<date_time>/`
 (ignored by git).
 
-![Parallel training environments in Isaac Lab](https://raw.githubusercontent.com/gaetanotorella/H1_2_Squat_Locomotion_RL/main/docs/media/isaac_training.gif)
+<p align="center"><img src="https://raw.githubusercontent.com/gaetanotorella/H1_2_Squat_Locomotion_RL/main/docs/media/isaac_training.gif" width="100%" alt="Parallel training environments in Isaac Lab"></p>
 
 *The final policy in the 4096 parallel environments, with robots commanded to different heights and
 velocities (2× speed).*
