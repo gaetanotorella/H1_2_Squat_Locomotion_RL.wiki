@@ -41,6 +41,8 @@ Videos, plots and the comparison with simulation: [Results](Results).
 
 ## Documentation
 
+The documentation is in the [Wiki](https://github.com/gaetanotorella/H1_2_Squat_Locomotion_RL/wiki):
+
 1. [Installation](Installation): dependencies and exact versions, build of SDK, simulator and controller, Isaac Lab
 2. [Training](Training): train, play and export a policy
 3. [Training environment](Training-environment): commands, observations, actions, rewards, events, curriculum, terminations, PPO
@@ -52,8 +54,6 @@ Videos, plots and the comparison with simulation: [Results](Results).
 9. [Building on this work](Building-on-this-work): what to reuse, how to extend it, sim-to-real lessons, open problems
 
 Questions and problems: [GitHub issues](https://github.com/gaetanotorella/H1_2_Squat_Locomotion_RL/issues).
-
-The pages are written in `docs/`; the Wiki is a copy made with `scripts/publish_wiki.py`.
 
 ## Quick start (sim2sim)
 

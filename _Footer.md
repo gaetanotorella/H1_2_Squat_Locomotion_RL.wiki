@@ -1,0 +1,1 @@
+*These pages are generated from [`docs/`](https://github.com/gaetanotorella/H1_2_Squat_Locomotion_RL/tree/main/docs) of the repository by `scripts/publish_wiki.py`: edits made here are overwritten, change `docs/` instead.*
