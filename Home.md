@@ -49,6 +49,9 @@ Videos, plots and the comparison with simulation: [Results](Results).
 6. [Evaluation](Evaluation): automated protocols, metrics, comparison, replay of real experiments
 7. [Real robot](Real-robot): deployment on the H1_2 with Docker, operating procedure
 8. [Results](Results): images and videos of the thesis
+9. [Building on this work](Building-on-this-work): what to reuse, how to extend it, sim-to-real lessons, open problems
+
+Questions and problems: [GitHub issues](https://github.com/gaetanotorella/H1_2_Squat_Locomotion_RL/issues).
 
 The pages are written in `docs/`; the Wiki is a copy made with `scripts/publish_wiki.py`.
 
